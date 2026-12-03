@@ -12,6 +12,10 @@ Most people would hand an AI agent at least one chore, but few know how to set t
 | 2 | [Bill & Subscription Tracker](playbooks/02-bill-subscription-tracker.md) | A table of your recurring charges, due dates, and suggested cuts | ~10 min |
 | 3 | [Inbox Triage](playbooks/03-inbox-triage.md) | Emails sorted into action buckets, with draft replies (nothing gets sent) | ~5 min |
 
+## Demo
+
+- [Novexit warehouse](novexit/index.html) — a self-contained offline Three.js fulfillment demo.
+
 ## Quickstart (2 minutes)
 
 1. Open a playbook in `playbooks/`.
